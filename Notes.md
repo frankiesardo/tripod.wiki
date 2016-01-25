@@ -1,0 +1,5 @@
+- Into interceptor (fn, var) ?
+- Prefix tree
+- Verb maps
+- Dynamic var for path-for
+- Swagger integration 
